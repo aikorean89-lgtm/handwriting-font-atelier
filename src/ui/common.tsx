@@ -24,7 +24,7 @@ export function TopBar({ step, onHome, onGallery, onStep, canStep }: {
           <span className="brand-seal" aria-hidden>글</span>
           <span className="brand-text">
             <span className="brand-name">폰트공방</span>
-            <span className="brand-credit">(만든이: 교사 좋은탴)</span>
+            <span className="brand-credit">(만든이: 교사 좋은탴 · © 2026)</span>
           </span>
         </button>
         {g >= 0 && (
